@@ -121,6 +121,7 @@ public class Apuesta extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    
     private void bNuevoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bNuevoActionPerformed
         CrearPartido partidoNuevo = new CrearPartido(this);
         partidoNuevo.setDefaultCloseOperation(JDialog.DISPOSE_ON_CLOSE);

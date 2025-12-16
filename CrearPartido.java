@@ -80,7 +80,8 @@ public class CrearPartido extends javax.swing.JFrame
     private void bAgregarPartidoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bAgregarPartidoActionPerformed
         añadePartido(tPartido.getText());
     }//GEN-LAST:event_bAgregarPartidoActionPerformed
-
+/*Cuando presionas enter añade el partido para que no sea necesario pulsar con el click*/
+    
     private void tPartidoKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_tPartidoKeyPressed
         if( evt.getKeyCode() == KeyEvent.VK_ENTER )
         {
@@ -114,7 +115,7 @@ public class CrearPartido extends javax.swing.JFrame
         //</editor-fold>
         //</editor-fold>
 
-        /* Create and display the form */
+        /* Crea la forma */
         java.awt.EventQueue.invokeLater(new Runnable() {
             public void run() {
                 new CrearPartido().setVisible(true);
